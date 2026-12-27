@@ -1,0 +1,12 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "people": 200,
+  "filler": 2000,
+  "epochs": 5,
+  "batch": 16,
+  "lr": 5e-05,
+  "samples": 5,
+  "seed": 0,
+  "out": "results",
+  "device": "cuda"
+}
